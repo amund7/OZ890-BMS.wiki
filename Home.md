@@ -3,10 +3,14 @@ Welcome to the OZ890-BMS wiki!
 Parts list:
 
 `I've used`
+
 `Arduino MEGA 2560`
-`LCD display: http://www.dx.com/p/2-8-tft-lcd-touch-shield-module-for-arduino-silver-blue-black-223437#.V2BmBPl96Uk`
+
+LCD display: 
+[http://www.dx.com/p/2-8-tft-lcd-touch-shield-module-for-arduino-silver-blue-black-223437#.V2BmBPl96Uk](http://www.dx.com/p/2-8-tft-lcd-touch-shield-module-for-arduino-silver-blue-black-223437#.V2BmBPl96Uk)
 
 `and`
+
 `Arduino NANO `
 
 `plus`
@@ -14,7 +18,7 @@ Parts list:
 `ESP8266`
 
 `Esp8266 needs a level switcher to 3.3V, found that here: `
-`http://www.dx.com/p/esp8266-serial-wi-fi-wireless-esp-01-adapter-module-3-3v-5v-compatible-for-arduino-403053#.V2BlIPl96Uk`
+[http://www.dx.com/p/esp8266-serial-wi-fi-wireless-esp-01-adapter-module-3-3v-5v-compatible-for-arduino-403053#.V2BlIPl96Uk](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-esp-01-adapter-module-3-3v-5v-compatible-for-arduino-403053#.V2BlIPl96Uk)
 
 `The logic of ESP8266 is that if found, it connects to my home WIFI. Useful for charging and testing at home. Fill your own SSID+password in the beginning of the program`
 
