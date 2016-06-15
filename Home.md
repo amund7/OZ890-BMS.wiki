@@ -8,6 +8,8 @@ This is Arduino code to poll live measurements from the OZ890 chip and post them
 Tested with Arduino MEGA 2560 and Arduino Nano. Should work on any arduino, but note different pins for I2C as well as different serial ports.
 Current (Amps) reading is very inaccurate, still not sure if it's my formulas and calibration that is off or if it's the best this BMS chip can do.
 
+My best result so far was when I calibrated it for 5 amps charging, it would show 20 amps when I pulled 30 amps. If I calibrate it to show ~ 30 amps correctly, it will show 6-7 amps when charging 5.
+
 The logic of ESP8266 is that if found, it connects to my home WIFI. Useful for charging and testing at home. Fill your own SSID+password in the beginning of the program
 
 
