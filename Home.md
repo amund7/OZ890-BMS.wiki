@@ -2,6 +2,10 @@ Welcome to the OZ890-BMS wiki!
 
 Parts list:
 
+EcityPower/BMSBattery 'Smart BMS' 
+
+[https://bmsbattery.com/bmspcm/330-smart-bms-513-cells-in-series-bms-pcm.html#/212-discharge_current-20_40a](https://bmsbattery.com/bmspcm/330-smart-bms-513-cells-in-series-bms-pcm.html#/212-discharge_current-20_40a)
+
 `I've used`
 
 `Arduino MEGA 2560`
