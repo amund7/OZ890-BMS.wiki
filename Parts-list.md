@@ -21,6 +21,8 @@ LCD display:
 
 `ESP8266`
 
+Nano only runs the 'BMS' project - BMSSettings is too big for it's memory, and it doesn't have enoug IO pins for the LCD.
+
 `Esp8266 needs a level switcher to 3.3V, found that here: `
 [http://www.dx.com/p/esp8266-serial-wi-fi-wireless-esp-01-adapter-module-3-3v-5v-compatible-for-arduino-403053#.V2BlIPl96Uk](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-esp-01-adapter-module-3-3v-5v-compatible-for-arduino-403053#.V2BlIPl96Uk)
 
